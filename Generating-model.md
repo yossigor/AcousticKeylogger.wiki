@@ -15,10 +15,14 @@ Where  the . . . represents that you should continue with the labels of the othe
 run:
 `cd Skype-Type`
 In order to use Logistic regression algorithm run the following command:
+
 `python3 generate_model.py <training_folder_path> <model_output_file_path>`
+
 It indicates that the training data is in the sound_test6 folder and that the output will be in a file named model.
 For the KNeighbors algorithm run:
-``python3 generate_model.py -c KNeighborsClassifier sklearn.neighbors --no_feature_selection <training_folder_path> <model_output_file_path>`
+
+`python3 generate_model.py -c KNeighborsClassifier sklearn.neighbors --no_feature_selection <training_folder_path> <model_output_file_path>`
+
 When you first run the generate_model.py script it will perform key extraction and feature extraction from every wav file and it will output them to a .press file. In the following runs of that script you it will read the .press files instead of analysing (They call it "mining") them again.
 The output will be something like this:
 ```Found 11 files already mined
