@@ -14,22 +14,9 @@ _
 Where  the . . . represents that you should continue with the labels of the other keys and _ represents the space key. You should get all those pairs of wav and ground truth in the same folder.
 run:
 `cd Skype-Type`
-In order to use Logistic regression algorithm run the following command:
+In order to use the Logistic regression algorithm run the following command:
 
-`python3 generate_model.py <training_folder_path> <model_output_file_path>`
+`python3.7 write_model_to_disk.py --training_folder <trainig folder path> --output <model output path>`
 
-It indicates that the training data is in the sound_test6 folder and that the output will be in a file named model.
-For the KNeighbors algorithm run:
-
-`python3 generate_model.py -c KNeighborsClassifier sklearn.neighbors --no_feature_selection <training_folder_path> <model_output_file_path>`
-
-When you first run the generate_model.py script it will perform key extraction and feature extraction from every wav file and it will output them to a .press file. In the following runs of that script you it will read the .press files instead of analysing (They call it "mining") them again.
-The output will be something like this:
-```Found 11 files already mined
-Found 0 files to mine
-Learning...
-Learning task completed!
-Writing model to disk
-Estimating accuracy...
-0.691998936736
+When you first run the write_model_to_disk.py script it will perform key extraction and feature extraction from every wav file and it will output them to a .press file. In the following runs of that script you it will read the .press files instead of analyzing them again.
 
