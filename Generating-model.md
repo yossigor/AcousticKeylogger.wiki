@@ -1,6 +1,6 @@
 First you should get a nice set of wav files that contains recordings from your victim. For each wav file that you have you should supply a "ground truth" file, this file should contain the labels of each keystrok in the corresponding wav file in a **separate line**.
 For example if you have a recording of all the letters from a to z and a space in the file abc.wav. You should supply a abc.txt file that contains:
-`a
+a
 b
 c
 d
